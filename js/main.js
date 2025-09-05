@@ -68,9 +68,14 @@ function renderCards(data) {
         gridContainer.appendChild(createCard(item,index));
     });
 }
-window.onload=()=>{
-  renderCards(myData);
-}
+window.onload = () => {
+  if (myData) {
+    renderCards(myData);
+  } else {
+    // wait until myData is ready
+    loadData().then(() => renderCards(myData));
+  }
+};
 function setActiveButton(clickedBtn) {
     buttons.forEach(btn => btn.setAttribute("clicked","f")); // reset all
     clickedBtn.setAttribute("clicked","t"); // highlight only the one clicked
