@@ -106,14 +106,16 @@ gridContainer.addEventListener("click", (e) => {
     }
 });
 
-console.log(mode);
-
+let logo = document.querySelector(".logo");
 mode.addEventListener("click",(e)=>{
       document.body.classList.toggle("dark");
   if (document.body.classList.contains("dark")) {
     e.target.src="assets/images/icon-sun.svg";
+    logo.src="assets/images/logo_white.svg";
   }else
   {
+    logo.src="assets/images/logo.svg"
     e.target.src="assets/images/icon-moon.svg";
   }
 })
+

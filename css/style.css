@@ -210,9 +210,9 @@ body.dark .nav-bar{
 body.dark .nav-bar .mode{
     background-color:var(--mainGrey);
 } 
-body.dark .logo{
+/* body.dark .logo{
      content: url("/assets/images/logo_text_only_white_keep_others.svg")
-}
+} */
 body.dark .filter button{
     color: var(--mainWhite);
     background-color: var(--secondaryGrey);
