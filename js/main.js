@@ -13,7 +13,6 @@ async function loadData() {
   try {
     const res = await fetch("data.json");
     myData = await res.json(); // store globally
-    console.log("Loaded:", myData);
   } catch (err) {
     console.error("Error loading data:", err);
   }
@@ -87,7 +86,7 @@ allBtn.addEventListener("click", () => {
 activBtn.addEventListener("click", () => {
    setActiveButton(activBtn);
     renderCards(myData.filter(item => item.isActive));
-    console.log(activBtn);
+
     
 });
 
